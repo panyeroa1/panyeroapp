@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "499459179904",
+    "firebase_url": "https://wallet-im2xad-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "wallet-im2xad",
+    "storage_bucket": "wallet-im2xad.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499459179904:android:e03bddca2e3183b2532d65",
+        "android_client_info": {
+          "package_name": "com.panyeroapp.online"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "499459179904-0r3kjn40eej7vans3dg5pli52ribv6lb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.panyeroapp.online",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "499459179904-gjsfgo58jb43rg5be1d4sidu9m7u7oom.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFe0JLmVd5b9C9DCnE6qDpbI_HUyEAzw0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "102254127112785564890",
+              "client_type": 3
+            },
+            {
+              "client_id": "499459179904-3bbk2ei43l907r44jhbih9cq485ppn26.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.panyerowallet.io"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
